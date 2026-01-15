@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - E-commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+    <script src="script.js" defer></script>
+    <script src="product-detail.js" defer></script>
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="my-shop.html">My Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="promotions.html">🔥 50% OFF!</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / 
+        <a href="promotions.html">Products</a> / 
+        <span id="product-name-breadcrumb">Product</span>
+    </div>
+
+    <div class="product-detail-container">
+        <div class="product-detail-grid">
+            <!-- Image Gallery -->
+            <div class="product-gallery">
+                <div class="main-image">
+                    <div class="discount-badge">20% OFF</div>
+                    <img src="images/wirelessheadphones.jpg" alt="Wireless Headphones" id="main-product-image" class="product-image-large">
+                </div>
+                <div class="thumbnail-images">
+                    <img src="images/wirelessheadphones.jpg" alt="View 1" class="thumbnail active" data-index="0">
+                    <img src="images/bluetoothspeaker.jpg" alt="View 2" class="thumbnail" data-index="1">
+                    <img src="images/smartwatch.jpg" alt="View 3" class="thumbnail" data-index="2">
+                    <img src="images/ledmouse.jpg" alt="View 4" class="thumbnail" data-index="3">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <h2 class="product-title" id="product-title">Wireless Headphones Pro</h2>
+                
+                <div class="product-meta">
+                    <div class="rating-section">
+                        <div class="rating" id="product-rating">★★★★★</div>
+                        <span class="rating-number">4.5</span>
+                        <span class="review-count">(245 reviews)</span>
+                    </div>
+                    <div class="stock-status in-stock">In Stock (15 available)</div>
+                </div>
+
+                <div class="price-section">
+                    <span class="current-price" id="product-price">$99.99</span>
+                    <span class="old-price-detail">$129.99</span>
+                </div>
+
+                <p class="product-description-short" id="product-description">
+                    Experience premium sound quality with our Wireless Headphones Pro. 
+                    Featuring advanced noise cancellation technology, 30-hour battery life, 
+                    and comfortable over-ear design.
+                </p>
+
+                <!-- Quantity Selector -->
+                <div class="option-group">
+                    <label>Quantity:</label>
+                    <div class="quantity-selector">
+                        <button class="qty-btn" id="decrease-qty">-</button>
+                        <input type="number" value="1" id="quantity-input" class="qty-input" readonly>
+                        <button class="qty-btn" id="increase-qty">+</button>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button class="add-to-cart-btn" id="add-to-cart-detail">Add to Cart</button>
+                    <button class="buy-now-btn" id="buy-now-btn">Buy Now</button>
+                </div>
+
+                <!-- Additional Info -->
+                <div class="additional-info">
+                    <div class="info-item">
+                        <span class="icon">🚚</span>
+                        <span>Free shipping on orders over $50</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">↩️</span>
+                        <span>30-day return policy</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🔒</span>
+                        <span>Secure payment</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="description">Description</button>
+                <button class="tab-btn" data-tab="features">Features</button>
+                <button class="tab-btn" data-tab="specifications">Specifications</button>
+                <button class="tab-btn" data-tab="reviews">Reviews (245)</button>
+            </div>
+
+            <div class="tab-content">
+                <div class="tab-panel active" id="description-tab">
+                    <h3>Product Description</h3>
+                    <p>Our Wireless Headphones Pro are engineered for audiophiles and casual listeners alike. With cutting-edge technology and premium materials, these headphones deliver an unparalleled listening experience.</p>
+                    <p>Whether you're commuting, working, or relaxing at home, enjoy crystal-clear audio with deep bass and crisp highs.</p>
+                </div>
+
+                <div class="tab-panel" id="features-tab">
+                    <h3>Key Features</h3>
+                    <ul class="features-list">
+                        <li>Active Noise Cancellation</li>
+                        <li>30-hour battery life</li>
+                        <li>Bluetooth 5.0 connectivity</li>
+                        <li>Premium leather ear cushions</li>
+                        <li>Foldable design with carrying case</li>
+                        <li>Built-in microphone for calls</li>
+                    </ul>
+                </div>
+
+                <div class="tab-panel" id="specifications-tab">
+                    <h3>Technical Specifications</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td class="spec-label">Brand</td>
+                            <td class="spec-value">AudioTech</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Model</td>
+                            <td class="spec-value">WH-Pro-2024</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Weight</td>
+                            <td class="spec-value">250g</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Bluetooth Version</td>
+                            <td class="spec-value">5.0</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Battery Life</td>
+                            <td class="spec-value">30 hours</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-label">Charging Time</td>
+                            <td class="spec-value">2 hours</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="tab-panel" id="reviews-tab">
+                    <h3>Customer Reviews</h3>
+                    <div class="review-item">
+                        <div class="review-header">
+                            <strong>John Doe</strong>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                        <p>Amazing sound quality! Best headphones I've ever owned.</p>
+                        <span class="review-date">2 days ago</span>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-header">
+                            <strong>Jane Smith</strong>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                        <p>Great headphones, very comfortable for long listening sessions.</p>
+                        <span class="review-date">1 week ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Your one-stop shop for quality products at unbeatable prices. We're committed to providing the best shopping experience.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="promotions.html">Products</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="profile.html">My Account</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get special offers and updates!</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input">
+                    <button class="newsletter-btn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 E-commerce Store. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

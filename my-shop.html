@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shop - E-commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+    <script src="script.js" defer></script>
+    <script src="my-shop.js" defer></script>
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="my-shop.html" class="active">My Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="promotions.html">🔥 50% OFF!</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <!-- Shop Header -->
+    <div class="shop-header">
+        <div class="shop-header-content">
+            <h1 class="shop-title">🛍️ My Shop</h1>
+            <p class="shop-subtitle">Discover Quality Products at Great Prices</p>
+            <div class="shop-stats">
+                <div class="stat-item">
+                    <span class="stat-number">28+</span>
+                    <span class="stat-label">Products</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">9</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Quality</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories Section with Panda -->
+    <div class="categories-section">
+        <div class="categories-container">
+            <div class="categories-content">
+                <h2 class="categories-title">Shop by Categories</h2>
+                <p class="categories-description">Explore our wide range of products across different categories</p>
+                <div class="categories-grid">
+                    <div class="category-item" data-category="electronics">
+                        <span class="category-icon">📱</span>
+                        <span class="category-name">Electronics</span>
+                    </div>
+                    <div class="category-item" data-category="fashion">
+                        <span class="category-icon">👕</span>
+                        <span class="category-name">Fashion</span>
+                    </div>
+                    <div class="category-item" data-category="home">
+                        <span class="category-icon">🏠</span>
+                        <span class="category-name">Home & Living</span>
+                    </div>
+                    <div class="category-item" data-category="sports">
+                        <span class="category-icon">⚽</span>
+                        <span class="category-name">Sports</span>
+                    </div>
+                    <div class="category-item" data-category="jewellery">
+                        <span class="category-icon">💎</span>
+                        <span class="category-name">Jewellery</span>
+                    </div>
+                    <div class="category-item" data-category="skincare">
+                        <span class="category-icon">🧴</span>
+                        <span class="category-name">Skincare</span>
+                    </div>
+                    <div class="category-item" data-category="shoes">
+                        <span class="category-icon">👟</span>
+                        <span class="category-name">Shoes</span>
+                    </div>
+                    <div class="category-item" data-category="kitchen">
+                        <span class="category-icon">🍳</span>
+                        <span class="category-name">Kitchen</span>
+                    </div>
+                    <div class="category-item" data-category="car">
+                        <span class="category-icon">🚗</span>
+                        <span class="category-name">Car Products</span>
+                    </div>
+                </div>
+            </div>
+            <div class="categories-image">
+                <img src="images/panda.jpg" alt="Shopping Panda" class="panda-image">
+            </div>
+            <div class="filter-section">
+            <h4>Sort By</h4>
+            <select class="sort-select" id="sort-select">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="name-az">Name: A to Z</option>
+                <option value="rating">Rating: High to Low</option>
+            </select>
+        </div>
+        </div>
+    </div>
+
+    <!-- Mobile Filter Toggle -->
+    <div class="mobile-filter-container">
+        <button class="mobile-filter-btn" id="mobile-filter-btn">
+            🔍 Filter & Sort
+        </button>
+    </div>
+
+    <!-- Filters & Sort Panel -->
+    <!-- <div class="filters-panel" id="filters-panel">
+        <div class="filters-header">
+            <h3>Filter & Sort</h3>
+            <button class="close-filters" id="close-filters">✕</button>
+        </div>
+    </div> -->
+        <!-- <div class="filter-section">
+            <h4>Categories</h4>
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="electronics">Electronics</button>
+                <button class="filter-btn" data-category="fashion">Fashion</button>
+                <button class="filter-btn" data-category="home">Home & Living</button>
+                <button class="filter-btn" data-category="sports">Sports</button>
+                <button class="filter-btn" data-category="jewellery">Jewellery</button>
+                <button class="filter-btn" data-category="skincare">Skincare</button>
+                <button class="filter-btn" data-category="shoes">Shoes</button>
+                <button class="filter-btn" data-category="kitchen">Kitchen</button>
+                <button class="filter-btn" data-category="car">Car Products</button>
+            </div>
+        </div> -->
+
+        <!-- <div class="filter-section">
+            <h4>Sort By</h4>
+            <select class="sort-select" id="sort-select">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="name-az">Name: A to Z</option>
+                <option value="rating">Rating: High to Low</option>
+            </select>
+        </div> -->
+    <!-- </div> -->
+
+    <div class="shop-container">
+        <div class="shop-content">
+            <div class="products-header">
+                <h2>All Products</h2>
+                <p class="products-count" id="products-count">Showing 28 products</p>
+            </div>
+
+            <div class="products-grid" id="shop-products-grid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Your one-stop shop for quality products at unbeatable prices. We're committed to providing the best shopping experience.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="my-shop.html">My Shop</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="profile.html">My Account</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get special offers and updates!</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input">
+                    <button class="newsletter-btn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 E-commerce Store. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

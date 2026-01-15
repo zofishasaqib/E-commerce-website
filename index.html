@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="my-shop.html">My Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="promotions.html">🔥 50% OFF!</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h2>Welcome to ShopeSphere E-Commerce Store</h2>
+            <p>Discover amazing products at unbeatable prices</p>
+            <a href="promotions.html"> <button class="cta-button" onclick="window.location.href='promotions.html'">Shop Now</button></a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="categories-slider-container">
+            <button class="slider-btn prev-btn" onclick="slideCategories(-1)">❮</button>
+            <div class="categories-slider">
+                <div class="categories-track" id="categories-track">
+                    <div class="category-card" onclick="navigateToCategory('electronics')">
+                        <img src="images/electronics.jpg" alt="Electronics" class="category-image">
+                        <h3>Electronics</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('fashion')">
+                        <img src="images/fashion.jpg" alt="Fashion" class="category-image">
+                        <h3>Fashion</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('home')">
+                        <img src="images/homeliving.jpg" alt="Home and Living" class="category-image">
+                        <h3>Home & Living</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('sports')">
+                        <img src="images/sports.jpg" alt="Sports" class="category-image">
+                        <h3>Sports</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('jewellery')">
+                        <img src="images/jewellery.jpg" alt="jewellery" class="category-image">
+                        <h3>Jewellery</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('skincare')">
+                        <img src="images/skincare.jpg" alt="Skincare" class="category-image">
+                        <h3>Skin Care</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('shoes')">
+                        <img src="images/shoes.jpg" alt="Shoes" class="category-image">
+                        <h3>Shoes</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('kitchen')">
+                        <img src="images/kitchen.jpg" alt="kitchen Accessories" class="category-image">
+                        <h3>Kitchen Accessories</h3>
+                    </div>
+                    <div class="category-card" onclick="navigateToCategory('car')">
+                        <img src="images/carproducts.jpg" alt="Car products" class="category-image">
+                        <h3>Car Products</h3>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn next-btn" onclick="slideCategories(1)">❯</button>
+        </div>
+        <div class="slider-dots" id="category-dots"></div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card" data-product-id="1">
+                <img src="images/wirelessheadphones.jpg" alt="WirelessHeadphones" class="product-image" onclick="viewProductDetail(1)">
+                <h3 onclick="viewProductDetail(1)">Wireless Headphones</h3>
+                <p class="price">$99.99</p>
+                <div class="rating">★★★★★</div>
+                <button class="add-to-cart" onclick="addFeaturedToCart(1, 'Wireless Headphones', 99.99, 'wirelessheadphones.jpg')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-product-id="2">
+                <img src="images/smartwatch.jpg" alt="SmartWatch" class="product-image" onclick="viewProductDetail(2)">
+                <h3 onclick="viewProductDetail(2)">Smart Watch</h3>
+                <p class="price">$199.99</p>
+                <div class="rating">★★★★☆</div>
+                <button class="add-to-cart" onclick="addFeaturedToCart(2, 'Smart Watch', 199.99, 'smartwatch.jpg')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-product-id="3">
+                <img src="images/laptopbackpack.jpg" alt="Laptopbackpack" class="product-image" onclick="viewProductDetail(3)">
+                <h3 onclick="viewProductDetail(3)">Laptop Backpack</h3>
+                <p class="price">$49.99</p>
+                <div class="rating">★★★★★</div>
+                <button class="add-to-cart" onclick="addFeaturedToCart(3, 'Laptop Backpack', 49.99, 'laptopbackpack.jpg')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-product-id="13">
+                <img src="images/chargingcables.jpg" alt="chargingcables" class="product-image" onclick="viewProductDetail(13)">
+                <h3 onclick="viewProductDetail(13)">Charging Cables</h3>
+                <p class="price">$16.99</p>
+                <div class="rating">★★★★★</div>
+                <button class="add-to-cart" onclick="addFeaturedToCart(13, 'Charging Cables', 16.99, 'chargingcables.jpg')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-product-id="12">
+                <img src="images/ledmouse.jpg" alt="Led mouse" class="product-image" onclick="viewProductDetail(12)">
+                <h3 onclick="viewProductDetail(12)">Wireless Mouse</h3>
+                <p class="price">$19.99</p>
+                <div class="rating">★★★★★</div>
+                <button class="add-to-cart" onclick="addFeaturedToCart(12, 'Wireless Mouse', 19.99, 'ledmouse.jpg')">Add to Cart</button>
+            </div>
+            <div class="product-card" data-product-id="4">
+                <img src="images/bluetoothspeaker.jpg" alt="BluetoothSpeaker" class="product-image" onclick="viewProductDetail(4)">
+                <h3 onclick="viewProductDetail(4)">Bluetooth Speaker</h3>
+                <p class="price">$79.99</p>
+                <div class="rating">★★★★☆</div>
+                <button class="add-to-cart" onclick="addFeaturedToCart(4, 'Bluetooth Speaker', 79.99, 'bluetoothspeaker.jpg')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Products Section with Link -->
+    <section class="all-products-section">
+        <div class="all-products-banner">
+            <div class="all-products-content">
+                <h2 class="section-title">Explore All Products</h2>
+                <p class="all-products-description">Discover our complete collection of 28+ amazing products across 9 categories!</p>
+                <div class="all-products-buttons">
+                    <a href="promotions.html" class="btn-primary">Browse All Products</a>
+                    <a href="promotions.html" class="btn-secondary">🔥 View 50% OFF Deals</a>
+                </div>
+                <div class="all-products-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">28+</span>
+                        <span class="stat-label">Products</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">9</span>
+                        <span class="stat-label">Categories</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50%</span>
+                        <span class="stat-label">OFF Sale</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Section -->
+    <section class="promotional-section">
+        <div class="promo-card">
+            <h3>Summer Sale</h3>
+            <p>Up to 50% off on selected items</p>
+            <button class="promo-button" onclick="window.location.href='promotions.html'">Shop Sale</button>
+        </div>
+        <div class="promo-card">
+            <h3>Free Shipping</h3>
+            <p>On orders over $50</p>
+            <button class="promo-button" onclick="window.location.href='promotions.html'">Learn More</button>
+        </div>
+        <div class="promo-card">
+            <h3>New Arrivals</h3>
+            <p>Check out our latest products</p>
+            <button class="promo-button" onclick="window.location.href='promotions.html'">Explore</button>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Your one-stop shop for quality products at unbeatable prices. We're committed to providing the best shopping experience.</p>
+                <div class="social-links">
+                    <a href="https://www.google.com/search?q=what+is+ecommerce+website&rlz=1C1FKPE_enPK1137PK1137&oq=what+is+e&gs_lcrp=EgZjaHJvbWUqDQgCEAAYkQIYgAQYigUyBggAEEUYOTIOCAEQRRgnGDsYgAQYigUyDQgCEAAYkQIYgAQYigUyDQgDEAAYkQIYgAQYigUyCggEEAAYsQMYgAQyBggFEEUYPDIGCAYQRRg8MgYIBxBFGDzSAQgzNTU0ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8" class="social-icon">📘</a>
+                    <a href="https://www.google.com/search?sca_esv=cbcc352c89b9e229&rlz=1C1FKPE_enPK1137PK1137&sxsrf=ANbL-n7NkCG32FtWGtjGPFIqdBkVgiyzYA:1768422323644&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3jljrY5CkLlk8Dq3IvwBz-SJyfRX_inP-J3Cs9lQZu9Jfs7bKPahJnRsHKc4onwyDq9WMnowl0OajFazw3AO9oOi2qAWkuujmdm2UjxlKGbRGijgslGqvgrX7_1OpuKS0IKYM69iP5f9Jt6kIjB8igHf_6GQ&q=demo+ecommerce+website&sa=X&ved=2ahUKEwjZkqfD7ouSAxWTU6QEHVxwGlkQtKgLegQIFRAB&biw=1280&bih=598&dpr=1.5&aic=0" class="social-icon">📷</a>
+                    <a href="https://www.google.com/search?q=connect+people+with+ecommerce+website&sca_esv=cbcc352c89b9e229&rlz=1C1FKPE_enPK1137PK1137&sxsrf=ANbL-n624a38RBAGmvhXxmvPeaGJaWtjjA%3A1768422280293&ei=iPtnaaKyEYyokdUP3769gAc&ved=0ahUKEwiiltGu7ouSAxUMVKQEHV9fD3AQ4dUDCBE&uact=5&oq=connect+people+with+ecommerce+website&gs_lp=Egxnd3Mtd2l6LXNlcnAiJWNvbm5lY3QgcGVvcGxlIHdpdGggZWNvbW1lcmNlIHdlYnNpdGVIwmtQ1wNYwWFwBngAkAEAmAH2AaAB6TCqAQYwLjQuMjW4AQPIAQD4AQGYAgugAsQSwgIKEAAYRxjWBBiwA8ICDRAAGIAEGIoFGEMYsAPCAgcQIxiwAhgnwgIGEAAYBxgewgIQEAAYgAQYigUYQxixAxiDAcICChAAGIAEGIoFGEPCAgUQABiABMICDRAAGIAEGA0YsQMYgwHCAgcQABiABBgNwgILEAAYgAQYigUYhgPCAgUQABjvBcICCBAAGIkFGKIEwgIIEAAYgAQYogTCAggQABgFGAcYHsICChAhGAoYoAEYwwSYAwCIBgGQBgqSBwYxLjAuMTCgB7CBAbIHBDItMTC4B78SwgcFMi0zLjjIB3-ACAE&sclient=gws-wiz-serp" class="social-icon">🐦</a>
+                    <a href="https://www.shopify.com/blog/best-ecommerce-sites" class="social-icon">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="my-shop.html">My Shop</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="profile.html">My Account</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get special offers and updates!</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input">
+                    <button class="newsletter-btn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 E-commerce Store. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
